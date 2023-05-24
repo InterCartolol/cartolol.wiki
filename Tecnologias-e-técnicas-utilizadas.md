@@ -2,6 +2,9 @@ Nesta página estaremos explicando melhor as tecnologias que foram escolhidas pa
 ### Organizacional
 > * [Trello](https://github.com/InterCartolol/cartolol/wiki/Trello)
 
+### Requisitos 
+> * Funcionais
+> * Não funcionais
 ### Frontend
 > * [ReactJS](https://github.com/InterCartolol/cartolol/wiki/ReactJS)
 > * [JSON Web Tokens](https://github.com/InterCartolol/cartolol/wiki/JSON-Web-Tokens)
