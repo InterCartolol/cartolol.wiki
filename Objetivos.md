@@ -1,0 +1,1 @@
+O principal propósito do Cartolol é gerar o entretenimento e o engajamento dos usuários e, com toda certeza, o projeto consegue executar essa tarefa com maestria. Enfim, o trabalho proposto apresenta uma implementação funcional de um site consistente, com um sistema rápido e prático, sendo sem dúvidas uma forma de divertimento na Internet feita com sucesso.
