@@ -3,7 +3,7 @@ Nesta página estaremos explicando melhor as tecnologias que foram escolhidas pa
 > * [Trello](https://github.com/InterCartolol/cartolol/wiki/Trello)
 
 ### Frontend
-> * ReactJS
+> * [ReactJS](https://github.com/InterCartolol/cartolol/wiki/ReactJS)
 > * JSON Web Tokens
 
 ### Backend
