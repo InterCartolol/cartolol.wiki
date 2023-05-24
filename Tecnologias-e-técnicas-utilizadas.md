@@ -4,7 +4,7 @@ Nesta página estaremos explicando melhor as tecnologias que foram escolhidas pa
 
 ### Frontend
 > * [ReactJS](https://github.com/InterCartolol/cartolol/wiki/ReactJS)
-> * JSON Web Tokens
+> * [JSON Web Tokens](https://github.com/InterCartolol/cartolol/wiki/JSON-Web-Tokens)
 
 ### Backend
 > * Next.js
