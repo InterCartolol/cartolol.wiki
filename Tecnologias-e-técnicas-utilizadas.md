@@ -1,6 +1,6 @@
 Nesta página estaremos explicando melhor as tecnologias que foram escolhidas para a criação do Cartolol.
 ### Organizacional
-> * Trello
+> * [Trello](https://github.com/InterCartolol/cartolol/wiki/Trello)
 
 ### Frontend
 > * ReactJS
