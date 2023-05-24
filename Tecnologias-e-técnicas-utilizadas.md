@@ -7,5 +7,4 @@ Nesta página estaremos explicando melhor as tecnologias que foram escolhidas pa
 > * [JSON Web Tokens](https://github.com/InterCartolol/cartolol/wiki/JSON-Web-Tokens)
 
 ### Backend
-> * Next.js
-> * MySQL
+> * [API First com Next.js e MySQL](https://github.com/InterCartolol/cartolol/wiki/API-First---Next.Js-e-MySQL)
