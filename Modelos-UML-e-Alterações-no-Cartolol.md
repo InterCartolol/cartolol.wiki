@@ -1,5 +1,3 @@
-# Modelo UML e Alterações no Cartolol
-
 ## Diagrama de Componentes e Implementação
 ![ComponentesEImplantacao](https://i.imgur.com/Rmp17xE.jpeg)
 ### Alterações:
