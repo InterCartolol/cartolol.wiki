@@ -1,4 +1,4 @@
-## Diagrama de Componentes e Implementação
+## Diagrama de Componentes e Implantação
 ![ComponentesEImplantacao](https://i.imgur.com/Rmp17xE.jpeg)
 ### Alterações:
 
