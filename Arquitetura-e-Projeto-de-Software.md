@@ -1,7 +1,7 @@
 ## Diagrama de Componentes e Implantação
 ![ComponentesEImplantacao](https://i.imgur.com/Rmp17xE.jpeg)
 ### Alterações:
-
+Foi feita a migração de todos as chamadas aos endpoints para um único arquivo, o Endpoints.js, assim aumentando a legibilidade do código e também evitando redundâncias desnecessárias ao se comunicar com o banco.
 Toda vez que ocorria a expansão da **Sidebar** nas telas: _Escalação_, _Perfil_ e _Ranking_, o sistema realizava uma chamada individual para a API solicitando os dados de usuário: _nome_ e _foto de perfil_. 
 
 ![UsuarioInfoSidebar](https://i.imgur.com/Uz8ad58.png)
