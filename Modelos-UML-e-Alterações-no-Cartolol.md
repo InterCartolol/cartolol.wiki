@@ -10,3 +10,6 @@ Toda vez que ocorria a expansão da **Sidebar** nas telas: _Escalação_, _Perfi
 No _Cartolol_ existem dois tipos de usuários, sendo eles: Administradores e Usuários convencionais.
 * **Administrador:** Gerencia o _Cartolol_ em si, tendo como funções: Gerenciar Mercado (abrir e fechar o mercado e passar rodadas), Gerenciar times e seus jogadores e seus respectivos pontos (adicionar, remover e editar informações).
 * **Usuário convencional:** Tem como funções utilizar o _Cartolol_ em si, sendo criando ou entrando em sua conta, escalar jogadores, editar suas informações de usuário (foto e senha) e verificar o Ranking de pontuações de jogadores.
+
+## Padrões de Projeto
+
