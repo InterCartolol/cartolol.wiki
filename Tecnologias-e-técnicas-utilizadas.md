@@ -5,6 +5,10 @@ Nesta página estaremos explicando melhor as tecnologias que foram escolhidas pa
 ### Requisitos 
 > * [Funcionais](https://github.com/InterCartolol/cartolol/wiki/Requisitos-Funcionais)
 > * [Não funcionais](https://github.com/InterCartolol/cartolol/wiki/Requisitos-n%C3%A3o-funcionais)
+
+### Documentação API 
+> * [APIs](https://documenter.getpostman.com/view/27660146/2s93m7WgkN)
+
 ### Frontend
 > * [ReactJS](https://github.com/InterCartolol/cartolol/wiki/ReactJS)
 > * [JSON Web Tokens](https://github.com/InterCartolol/cartolol/wiki/JSON-Web-Tokens)
