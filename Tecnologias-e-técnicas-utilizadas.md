@@ -1,4 +1,7 @@
 Nesta página estaremos explicando melhor as tecnologias que foram escolhidas para a criação do Cartolol.
+### Arquitetura e projeto de software.
+> * [Diagramas e atualizações](https://github.com/InterCartolol/cartolol/wiki/Arquitetura-e-Projeto-de-Software)
+
 ### Organizacional
 > * [Trello](https://github.com/InterCartolol/cartolol/wiki/Trello)
 
